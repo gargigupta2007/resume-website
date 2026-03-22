@@ -1,0 +1,220 @@
+/* Color variables for consistent palette matching the reference */
+:root {
+    --primary-bg: #f4c000;
+    /* Yellow background */
+    --header-bg: #2b3949;
+    /* Dark blue/gray */
+    --sidebar-bg: #e2e2e2;
+    /* Light gray */
+    --text-color: #333;
+    --white: #ffffff;
+    --icon-color: #2b3949;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Layout - Two Column Wrapper */
+.resume-wrapper {
+    background-color: var(--white);
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+}
+
+/* Sidebar Column */
+.sidebar {
+    width: 33%;
+    background-color: var(--sidebar-bg);
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* Broken image container styling for the profile photo */
+.profile-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2.5rem;
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
+    background-color: #999;
+    border: 6px solid var(--white);
+    text-align: center;
+    line-height: 170px;
+    font-size: 0.8rem;
+    color: #fff;
+}
+
+.sidebar-section {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.sidebar-section h2 {
+    font-size: 1.1rem;
+    color: var(--header-bg);
+    margin-bottom: 0.5rem;
+    letter-spacing: 1.5px;
+}
+
+.sidebar-section hr {
+    border: none;
+    height: 2px;
+    background-color: var(--header-bg);
+    margin-bottom: 1rem;
+}
+
+.sidebar-section p,
+.sidebar-section li {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-section ul {
+    list-style-position: inside;
+}
+
+/* Main Content Column */
+.main-content {
+    width: 67%;
+    background-color: var(--white);
+}
+
+.main-header {
+    background-color: var(--header-bg);
+    color: var(--white);
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.main-header h1 {
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.main-header p {
+    font-size: 1rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* Content Sections */
+.content-section {
+    padding: 2rem 2.5rem 0;
+}
+
+.content-section h2 {
+    font-size: 1.2rem;
+    color: var(--header-bg);
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+/* Fake icon for section headers */
+.content-section h2::before {
+    content: "■";
+    /* Small square */
+    margin-right: 10px;
+    color: var(--header-bg);
+    font-size: 0.9rem;
+}
+
+.content-section hr {
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin-bottom: 1rem;
+}
+
+.content-section p {
+    font-size: 0.95rem;
+    text-align: justify;
+    margin-bottom: 1rem;
+}
+
+.job,
+.edu-item,
+.achievement-item {
+    margin-bottom: 1.5rem;
+}
+
+.job h3,
+.edu-item h3,
+.achievement-item h3 {
+    font-size: 1.05rem;
+    color: var(--header-bg);
+    font-weight: 700;
+}
+
+.duration,
+.school-details {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.job ul {
+    margin-left: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.job ul li {
+    margin-bottom: 0.3rem;
+    text-align: justify;
+}
+
+/* Certificate */
+.certificate-img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    margin-top: 1rem;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    body {
+        padding: 0;
+    }
+
+    .resume-wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar,
+    .main-content {
+        width: 100%;
+    }
+}
